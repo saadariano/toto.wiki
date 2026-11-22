@@ -1,4 +1,4 @@
-# Installation
+# Description
 
 Linko Net is a searchable directory of websites, online tools, and useful resources. Browse by category, search by keyword, save frequently used links as favorites, and export the directory. You can use Linko Net in your browser or install the Android app.
 
